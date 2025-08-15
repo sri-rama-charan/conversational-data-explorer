@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+:root {
+  --bg-dark: #202123; /* ChatGPT dark background */
+  --text-dark: #d1d5db; /* Light gray text */
+}
+
